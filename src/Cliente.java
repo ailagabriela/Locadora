@@ -1,10 +1,12 @@
+package model;
+
 public class Cliente {
     String nome;
-    String numero;
+    String telefone;
 
-    public Cliente(String nome, String numero) {
+    public Cliente(String nome, String telefone) {
         this.nome = nome;
-        this.numero = numero;
+        this.telefone = telefone;
     }
 
     public String getNome() {
@@ -15,11 +17,11 @@ public class Cliente {
         this.nome = nome;
     }
 
-    public String getNumero() {
-        return numero;
+    public String getTelefone() {
+        return telefone;
     }
 
-    public void setNumero(String numero) {
-        this.numero = numero;
+    public void setTelefone(String telefone) {
+        this.telefone = telefone;
     }
 }

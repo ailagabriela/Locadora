@@ -1,3 +1,5 @@
+package model;
+
 public class Aluguel {
     Cliente cliente;
     Filme filme;
@@ -7,6 +9,14 @@ public class Aluguel {
         this.cliente = cliente;
         this.filme = filme;
         this.dias = dias;
+    }
+
+    public double valor(){
+        double valor = dias;
+            if (dias > 29) {
+                valor = valor - 10;
+            }
+            return valor;
     }
 
     public Cliente getCliente() {

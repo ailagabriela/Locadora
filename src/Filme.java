@@ -1,3 +1,5 @@
+package model;
+
 public class Filme {
     String titulo;
     String genero;
